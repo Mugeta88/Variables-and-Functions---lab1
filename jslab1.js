@@ -1,21 +1,39 @@
-function formatFullName (firstName, lastName) {
-    if (firstName === "" || lastName === "") {
-        console.log("Invalid name input");
+// //Task 2: Mathematical Operations with Multiple Parameters:
+// function formatFullName (firstName, lastName) {
+//     if (firstName === "" || lastName === "") {
+//         console.log("Invalid name input");
+//     } 
+//     else {
+//         let first = firstName.charAt(0);
+//         let last = lastName.charAt(0);
+    
+//         let firstCap = first.toUpperCase();
+//         let lastCap = last.toUpperCase();
+    
+//         let first2 = firstName.slice(1);
+//         let last2 = lastName.slice(1);
+    
+    
+//         console.log(lastCap + last2, firstCap + first2);
+//         }
+
+// }
+
+// formatFullName("tom", "bates")
+
+
+
+
+
+//Task 3: Functions with Conditional Logic:
+function calculateTotalCost (price, quantity, taxRate) {
+    if (typeof(price) === "number" && typeof(quantity) === "number" && typeof(taxRate) === "number" ) {
+        totalCost = (price * quantity) * (1 + taxRate) 
+        console.log(`Total cost: $${totalCost}`);
     } 
     else {
-        let first = firstName.charAt(0);
-        let last = lastName.charAt(0);
-    
-        let firstCap = first.toUpperCase();
-        let lastCap = last.toUpperCase();
-    
-        let first2 = firstName.slice(1);
-        let last2 = lastName.slice(1);
-    
-    
-        console.log(lastCap + last2, firstCap + first2);
-        }
-
+        console.log("Invalid input")
+    }
 }
+calculateTotalCost(5, 3, .05)
 
-formatFullName("tom", "bates")

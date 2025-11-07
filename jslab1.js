@@ -26,14 +26,28 @@
 
 
 //Task 3: Functions with Conditional Logic:
-function calculateTotalCost (price, quantity, taxRate) {
-    if (typeof(price) === "number" && typeof(quantity) === "number" && typeof(taxRate) === "number" ) {
-        totalCost = (price * quantity) * (1 + taxRate) 
-        console.log(`Total cost: $${totalCost}`);
-    } 
-    else {
-        console.log("Invalid input")
+// function calculateTotalCost (price, quantity, taxRate) {
+//     if (typeof(price) === "number" && typeof(quantity) === "number" && typeof(taxRate) === "number" ) {
+//         totalCost = (price * quantity) * (1 + taxRate) 
+//         console.log(`Total cost: $${totalCost}`);
+//     } 
+//     else {
+//         console.log("Invalid input")
+//     }
+// }
+// calculateTotalCost(5, 3, .05)
+
+
+
+
+//Task 3: Functions with Conditional Logic:
+function checkEligibility(age, isEmployed) {
+    if (age > 18 && isEmployed === true) {
+        console.log("You are eligible");
+    } else if (age > 18 && isEmployed === false) {
+        console.log("You are conditionally eligible")
+    } else {
+        console.log("You are not eligible")
     }
 }
-calculateTotalCost(5, 3, .05)
-
+checkEligibility(16, true)
